@@ -45,7 +45,7 @@ Plearn has shifted its focus from legacy decentralized finance (DeFi) services t
 
 - **Existing infrastructure.** PLN is deployed as a BEP-20 token on BNB Smart Chain.
 - **Membership in development.** As of November 2026, the proposed PLN holding and locking mechanisms for membership eligibility are still under development and unavailable to users. Eligibility requirements, fees, and benefit entitlements are still being defined.
-- **Community and partner services.** The whitepaper shows examples of community activities and describes potential benefits such as private club access and yacht-related experiences. It leaves current service availability unspecified.
+- **Community and partner services.** Potential membership benefits include private club privileges and yacht-related experiences, subject to applicable program terms, partner arrangements, and operational capacity.
 - **Internal research.** The whitepaper describes work on real-world assets and institutional investment infrastructure as limited internal research outside the core membership business.
 
 ## Whitepaper
